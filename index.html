@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduSmart | Education Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>Edu<span>Smart</span></h2>
+        <div class="links">
+            <a href="#home">Bosh sahifa</a>
+            <a href="#courses">Kurslar</a>
+            <a href="#about">Biz haqimizda</a>
+            <a href="#contact">Aloqa</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">WELCOME TO EDUSMART</p>
+        <h1>Bilim sari <span>aqlli qadam.</span></h1>
+        <p>
+            EduSmart bilan yangi bilimlarni o'rganing,
+            o'z qobiliyatingizni rivojlantiring va
+            kelajagingizni yarating.
+        </p>
+        <a href="#courses" class="btn">Boshlash →</a>
+    </div>
+
+    <div class="hero-card">
+        <div class="icon">✦</div>
+        <h2>Learn Smarter</h2>
+        <p>Bugun o'rganing, ertaga muvaffaqiyatga erishing!</p>
+        <div class="progress">
+            <div></div>
+        </div>
+        <small>Learning progress: 75%</small>
+    </div>
+</section>
+
+<section class="stats">
+    <div><h2>01</h2><p>Qulay o'rganish</p></div>
+    <div><h2>02</h2><p>Amaliy bilim</p></div>
+    <div><h2>03</h2><p>Yangi imkoniyatlar</p></div>
+</section>
+
+<section class="courses" id="courses">
+    <p class="tag">OUR COURSES</p>
+    <h2>O'zingizga mos <span>yo'nalishni</span> tanlang</h2>
+
+    <input type="text" id="search"
+    placeholder="Kurslarni qidirish...">
+
+    <div class="course-list">
+        <div class="course">
+            <h3>💻 Programming</h3>
+            <p>Dasturlash asoslarini o'rganing.</p>
+            <button onclick="chooseCourse('Programming')">
+                Tanlash →
+            </button>
+        </div>
+
+        <div class="course">
+            <h3>🌐 Web Development</h3>
+            <p>HTML, CSS va JavaScript.</p>
+            <button onclick="chooseCourse('Web Development')">
+                Tanlash →
+            </button>
+        </div>
+
+        <div class="course">
+            <h3>🇬🇧 English Language</h3>
+            <p>Ingliz tilidagi bilimlaringizni oshiring.</p>
+            <button onclick="chooseCourse('English Language')">
+                Tanlash →
+            </button>
+        </div>
+
+        <div class="course">
+            <h3>📱 Android Development</h3>
+            <p>Kotlin yordamida mobil dasturlash.</p>
+            <button onclick="chooseCourse('Android Development')">
+                Tanlash →
+            </button>
+        </div>
+    </div>
+    <p id="result"></p>
+</section>
+
+<section class="about" id="about">
+    <p class="tag">ABOUT EDUSMART</p>
+    <h2>Ta'lim — kelajak kaliti.</h2>
+    <p>
+        EduSmart — o'quvchilarga zamonaviy bilimlarni
+        o'rganish va yangi ko'nikmalarni rivojlantirish
+        uchun yaratilgan ta'lim platformasi.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Kelajagingizni bugun boshlang!</h2>
+    <p>Bilim olish sari birinchi qadamingizni qo'ying.</p>
+    <a href="#courses" class="btn">Kurslarni ko'rish →</a>
+</section>
+
+<footer>
+    <h2>Edu<span>Smart</span></h2>
+    <p>© 2026 EduSmart. All rights reserved.</p>
+    <p>Designed by Ramiza Mirova</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
