@@ -1,0 +1,2 @@
+# EduSmart
+Modern Educational Platform
