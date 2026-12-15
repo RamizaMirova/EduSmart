@@ -1,0 +1,28 @@
+
+function chooseCourse(course) {
+  const result = document.getElementById("result");
+
+  const messages = {
+    programming: "Programming — learn to create websites and apps!",
+    design: "Design — develop your creativity!",
+    english: "English — improve your language skills!",
+    ai: "Artificial Intelligence — explore the future of technology!"
+  };
+
+  result.textContent = messages[course] || "Course not found.";
+}
+
+const searchInput = document.getElementById("search");
+
+searchInput.addEventListener("input", function () {
+  const searchText = searchInput.value.toLowerCase();
+  const courses = document.querySelectorAll(".course-card");
+
+  courses.forEach(function (course) {
+    const courseName = course.textContent.toLowerCase();
+
+    course.style.display = courseName.includes(searchText)
+      ? "block"
+      : "none";
+  });
+});
